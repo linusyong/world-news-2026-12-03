@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>3 December 2026 — world news in one image</title>
+<title>Thursday 3 December 2026 — the world in one day</title>
 <style>
   @page { size: 1024px 1024px; margin: 0; }
   * { box-sizing: border-box; }
@@ -17,216 +17,484 @@
     position: relative;
     width: 1024px;
     height: 1024px;
-    padding: 26px 28px 22px;
+    padding: 14px 16px 10px;
     background:
-      repeating-linear-gradient(0deg, rgba(21,18,14,.035) 0 1px, transparent 1px 4px),
+      repeating-linear-gradient(0deg, rgba(21,18,14,.028) 0 1px, transparent 1px 4px),
       #f2ecdf;
   }
   .rule { height: 3px; background: #15120e; }
-  .thin { height: 1px; background: #15120e; opacity: .55; }
+  .thin { height: 1px; background: #15120e; opacity: .5; }
 
   header { position: relative; }
   .kicker {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    font-size: 18px;
-    font-weight: 800;
-    letter-spacing: .16em;
-    color: #8f2b22;
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 11px; font-weight: 800; letter-spacing: .17em; color: #8f2b22;
+    text-transform: uppercase;
   }
-  .kicker span:last-child { color: #15120e; letter-spacing: .14em; }
+  .kicker span:last-child { color: #15120e; letter-spacing: .13em; }
   h1 {
-    font-family: "DejaVu Serif", Georgia, serif;
-    font-weight: 700;
-    font-size: 86px;
-    line-height: .98;
-    letter-spacing: -.035em;
-    margin: 12px 0 10px;
-    white-space: nowrap;
+    font-family: "DejaVu Serif", Georgia, serif; font-weight: 700;
+    font-size: 58px; line-height: .98; letter-spacing: -.035em;
+    margin: 6px 0 5px; white-space: nowrap;
   }
   h1 em { font-style: normal; color: #c03127; }
   .deck {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    font-size: 16.5px;
-    font-weight: 700;
-    letter-spacing: .045em;
-    text-transform: uppercase;
-    color: #4a443b;
-    margin-bottom: 10px;
-    white-space: nowrap;
+    font-size: 10.5px; line-height: 1.3; color: #3d382f; margin: 0 0 8px;
+    white-space: nowrap; overflow: hidden;
   }
   .deck b { color: #15120e; }
 
+  .timeline {
+    display: grid; grid-template-columns: repeat(6, 1fr);
+    border-top: 3px solid #15120e; border-bottom: 1px solid #15120e;
+    margin-bottom: 8px;
+  }
+  .tl { padding: 3px 7px 4px; border-right: 1px solid rgba(21,18,14,.28); }
+  .tl:last-child { border-right: 0; }
+  .tl b { display: block; font-size: 8px; letter-spacing: .12em; color: #8f2b22; }
+  .tl span { display: block; font-size: 8.5px; font-weight: 700; line-height: 1.15; }
+  .tl i { font-style: normal; font-weight: 400; color: #555047; }
+
   .grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-auto-rows: 1fr;
-    gap: 14px 16px;
-    height: 744px;
-    margin-top: 14px;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 190px; gap: 8px; margin-bottom: 8px;
   }
   .card {
-    background: #fffdf6;
-    border: 1.5px solid #15120e;
-    border-left: 7px solid var(--c);
-    padding: 14px 15px 12px 13px;
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    overflow: hidden;
+    background: #fffdf6; border: 1.2px solid #15120e;
+    display: flex; flex-direction: column; overflow: hidden;
   }
-  .icon {
-    flex: 0 0 94px;
-    width: 94px;
-    height: 94px;
+  .scene { position: relative; height: 66px; border-bottom: 1px solid #15120e; background: var(--sky); overflow: hidden; }
+  .scene svg { position: absolute; inset: 0; width: 100%; height: 66px; display: block; }
+  .tag {
+    position: absolute; left: 0; top: 0; z-index: 3;
+    font-size: 7.4px; font-weight: 800; letter-spacing: .11em;
+    background: var(--c); color: #fff; padding: 2px 5px 2px 4px;
   }
-  .icon svg { width: 94px; height: 94px; display: block; }
-  .txt { min-width: 0; }
-  h2 {
-    font-size: 31px;
-    line-height: 1.02;
-    letter-spacing: -.025em;
-    font-weight: 800;
-    margin: 0 0 7px;
-    text-transform: uppercase;
+  .pin {
+    position: absolute; right: 4px; top: 3px; z-index: 3;
+    font-family: "DejaVu Serif", serif; font-size: 16px; font-weight: 700;
+    color: #fff; text-shadow: 0 0 3px rgba(0,0,0,.75);
   }
-  p {
-    margin: 0;
-    font-size: 21px;
-    line-height: 1.12;
-    font-weight: 700;
-    color: var(--c);
-    letter-spacing: -.01em;
+  .body { padding: 5px 7px 4px; display: flex; flex-direction: column; flex: 1; }
+  h3 { font-size: 12.3px; line-height: 1.12; letter-spacing: -.015em; margin: 0 0 3px; }
+  .body p { font-size: 9.15px; line-height: 1.25; margin: 0; color: #2c2823; }
+  .body p b { color: #15120e; }
+  .src {
+    margin-top: auto; padding-top: 3px; display: flex; align-items: center; gap: 4px;
+    font-size: 6.3px; letter-spacing: .03em; color: #5d564b; white-space: nowrap;
   }
+  .chip {
+    font-size: 5.8px; font-weight: 800; letter-spacing: .06em; color: #fff;
+    background: #2e6b4f; padding: 1.5px 3px; border-radius: 1px;
+  }
+  .chip.rep { background: #a45f13; }
+  .chip.off { background: #1f4e79; }
+  .chip.sch { background: #5b3a8e; }
+
+  .also { border-top: 3px solid #15120e; }
+  .also-head {
+    display: flex; justify-content: space-between; align-items: baseline;
+    padding: 3px 0 3px; border-bottom: 1px solid #15120e;
+  }
+  .also-head h2 {
+    font-size: 11px; letter-spacing: .15em; margin: 0; text-transform: uppercase;
+  }
+  .also-head span { font-size: 8px; letter-spacing: .08em; color: #5d564b; text-transform: uppercase; }
+  .also-list {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    column-gap: 14px; padding: 3px 0 2px;
+  }
+  .also-list ul { list-style: none; margin: 0; padding: 0; }
+  .also-list li {
+    font-size: 7.9px; line-height: 1.18; padding: 2.5px 0 2.5px 0;
+    border-bottom: 1px dotted rgba(21,18,14,.22);
+  }
+  .also-list li:last-child { border-bottom: 0; }
+  .co { font-size: 6.4px; font-weight: 800; letter-spacing: .07em; color: #8f2b22; margin-right: 2px; }
+  .num { font-weight: 800; }
+
+  .numbers {
+    display: grid; grid-template-columns: repeat(6, 1fr);
+    border-top: 3px solid #15120e; border-bottom: 1px solid #15120e;
+  }
+  .n { padding: 3px 7px 4px; border-right: 1px solid rgba(21,18,14,.28); }
+  .n:last-child { border-right: 0; }
+  .n b { display: block; font-family: "DejaVu Serif", serif; font-size: 17px; line-height: 1; letter-spacing: -.03em; }
+  .n span { display: block; font-size: 7px; line-height: 1.15; color: #4a443b; text-transform: uppercase; letter-spacing: .04em; }
 
   footer {
-    position: absolute;
-    left: 28px;
-    right: 28px;
-    bottom: 18px;
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    font-size: 15px;
-    font-weight: 700;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-    color: #4a443b;
+    display: flex; justify-content: space-between; align-items: baseline;
+    padding-top: 4px; font-size: 6.6px; color: #5d564b; letter-spacing: .03em;
   }
+  footer b { color: #15120e; letter-spacing: .1em; }
 </style>
 </head>
 <body>
 <div class="poster">
+  <div class="rule"></div>
   <header>
-    <div class="kicker"><span>World news · one image</span><span>Thursday</span></div>
-    <div class="rule" style="margin-top:7px"></div>
-    <h1><em>3</em> December 2026</h1>
-    <div class="deck"><span><b>Six stories</b> that shaped the day</span><span>Europe · Asia · Africa · Americas · Climate · Tech</span></div>
-    <div class="thin"></div>
+    <div class="kicker">
+      <span>The world in one day &middot; 33 stories &middot; 11 regions</span>
+      <span>All reported Thursday 3 December 2026</span>
+    </div>
+    <h1>Thursday <em>3</em> December 2026</h1>
+    <p class="deck"><b>Russian missile hits a Kyiv mall; India&rsquo;s Rajya Sabha votes 177&ndash;65 to enlarge Parliament; November breaches 2&deg;C; Kim ends his China visit; Houthi debris strikes Riyadh; 224 dead off Mauritania.</b></p>
   </header>
 
-  <main class="grid">
-    <article class="card" style="--c:#b83227">
-      <div class="icon">
-        <svg viewBox="0 0 64 64" aria-hidden="true">
-          <path d="M6 56h52" stroke="#15120e" stroke-width="5" stroke-linecap="round"/>
-          <path d="M8 32l12-6 12 6v24H8z" fill="#2b2620"/>
-          <path d="M32 32l12-6 12 6v24H32z" fill="#3a332b"/>
-          <rect x="12" y="38" width="6" height="6" fill="#f2ecdf"/>
-          <rect x="22" y="38" width="6" height="6" fill="#f2ecdf"/>
-          <rect x="12" y="48" width="6" height="5" fill="#f2ecdf"/>
-          <rect x="36" y="38" width="6" height="6" fill="#f2ecdf"/>
-          <rect x="46" y="38" width="6" height="6" fill="#f2ecdf"/>
-          <path d="M56 5l-13 18" stroke="#b83227" stroke-width="7" stroke-linecap="round"/>
-          <path d="M57 3l3 6-6-1z" fill="#15120e"/>
-          <path d="M43 23l7 2-6 5z" fill="#b83227"/>
-          <path d="M39 26l-7 6M33 24l-4 2" stroke="#8b8378" stroke-width="3" stroke-linecap="round"/>
-          <path d="M28 30l3 3 3-4 3 3 3-3 2 4" fill="none" stroke="#e07a1f" stroke-width="4" stroke-linejoin="round"/>
+  <div class="timeline">
+    <div class="tl"><b>OVERNIGHT</b><span>Kyiv attacked for third day</span></div>
+    <div class="tl"><b>MORNING</b><span>India upper house votes <i>177&ndash;65</i></span></div>
+    <div class="tl"><b>MIDDAY</b><span>Kyiv mall hit: <i>4 killed</i></span></div>
+    <div class="tl"><b>LATE MORNING</b><span>Nepal declares <i>3,915</i> dead</span></div>
+    <div class="tl"><b>AFTERNOON</b><span>Justices split on AR-15 ban</span></div>
+    <div class="tl"><b>20:14 UTC</b><span>Europa Clipper Earth flyby</span></div>
+  </div>
+
+  <div class="grid">
+
+    <article class="card" style="--c:#8f2b22;--sky:#c9d3dc">
+      <div class="scene">
+        <svg viewBox="0 0 242 66" preserveAspectRatio="none">
+          <rect width="242" height="66" fill="#c9d3dc"/>
+          <circle cx="30" cy="18" r="14" fill="#e8e2d4" opacity=".55"/>
+          <path d="M0 54h242v12H0z" fill="#8f8778"/>
+          <path d="M40 54V30h104v24z" fill="#3c3a38"/>
+          <path d="M40 30l14-9 18 9 14-7 20 7 18-6 20 6z" fill="#55514b"/>
+          <path d="M74 54V38h16v16M96 54V38h16v16" fill="#e8d9b8"/>
+          <path d="M62 27l5-16 4 1-3 16z" fill="#f3efe6"/>
+          <circle cx="72" cy="10" r="5" fill="#e7b23b"/>
+          <path d="M70 14l-7 12 9 6 7-10z" fill="#c03127"/>
+          <circle cx="52" cy="24" r="7" fill="#6f6a63"/><circle cx="44" cy="19" r="5" fill="#6f6a63"/>
+          <path d="M120 22l40 12" stroke="#8f2b22" stroke-width="3" opacity=".55"/>
+          <path d="M0 54h242" stroke="#2b2723" stroke-width="1"/>
         </svg>
+        <span class="tag">EUROPE &middot; UKRAINE</span><span class="pin">1</span>
       </div>
-      <div class="txt"><h2>Russian missile hits Kyiv mall</h2><p>4 killed, 26 wounded</p></div>
+      <div class="body">
+        <h3>Missile hits Kyiv mall: 4 killed, 26 hurt</h3>
+        <p>Third straight day of Russian daylight strikes. Ukraine reports <b>33 killed and 124 hurt</b> nationwide in 24 hours.</p>
+        <div class="src"><span class="chip">CONFIRMED</span> AP &middot; Reuters &middot; Kyiv Independent</div>
+      </div>
     </article>
 
-    <article class="card" style="--c:#c26a12">
-      <div class="icon">
-        <svg viewBox="0 0 64 64" aria-hidden="true">
-          <circle cx="32" cy="30" r="17" fill="#e5a227"/>
-          <circle cx="32" cy="30" r="10" fill="#f6d37a"/>
-          <path d="M32 2v7M32 51v7M4 30h7M53 30h7M12 10l5 5M47 45l5 5M52 10l-5 5M17 45l-5 5" stroke="#c26a12" stroke-width="4" stroke-linecap="round"/>
-          <rect x="44" y="28" width="10" height="30" rx="5" fill="#f2ecdf" stroke="#15120e" stroke-width="2.5"/>
-          <rect x="46.5" y="38" width="5" height="16" rx="2.5" fill="#b83227"/>
-          <circle cx="49" cy="34" r="2.2" fill="#b83227"/>
+    <article class="card" style="--c:#b07b1e;--sky:#efe3c6">
+      <div class="scene">
+        <svg viewBox="0 0 242 66" preserveAspectRatio="none">
+          <rect width="242" height="66" fill="#efe3c6"/>
+          <path d="M0 55h242v11H0z" fill="#cfbf9d"/>
+          <path d="M92 28h58v27H92z" fill="#d9c49a"/>
+          <path d="M88 30a33 33 0 0 1 66 0z" fill="#b98d3e"/>
+          <path d="M121 8v14M121 8l9 4-9 4" stroke="#7a5a1c" stroke-width="1.5"/>
+          <path d="M95 55V34M108 55V34M121 55V34M134 55V34M147 55V34" stroke="#8a6a2c" stroke-width="3"/>
+          <path d="M94 34h56" stroke="#8a6a2c" stroke-width="2"/>
+          <g fill="#1f4e79">
+            <circle cx="64" cy="24" r="2.4"/><circle cx="70" cy="24" r="2.4"/><circle cx="76" cy="24" r="2.4"/>
+            <circle cx="64" cy="30" r="2.4"/><circle cx="70" cy="30" r="2.4"/><circle cx="76" cy="30" r="2.4"/>
+            <circle cx="64" cy="36" r="2.4"/><circle cx="70" cy="36" r="2.4"/><circle cx="76" cy="36" r="2.4"/>
+          </g>
+          <g fill="#c03127">
+            <circle cx="166" cy="24" r="2.4"/><circle cx="172" cy="24" r="2.4"/><circle cx="178" cy="24" r="2.4"/>
+            <circle cx="166" cy="30" r="2.4"/><circle cx="172" cy="30" r="2.4"/><circle cx="178" cy="30" r="2.4"/>
+            <circle cx="166" cy="36" r="2.4"/><circle cx="172" cy="36" r="2.4"/>
+          </g>
         </svg>
+        <span class="tag">SOUTH ASIA &middot; INDIA</span><span class="pin">2</span>
       </div>
-      <div class="txt"><h2>Record El Niño heat</h2><p>Strongest since 1950 — UN</p></div>
+      <div class="body">
+        <h3>Rajya Sabha passes 132nd Amendment, 177&ndash;65</h3>
+        <p>Lok Sabha approved it 363&ndash;166. Seats rise about half; one-third reserved for women. Opposition cries gerrymandering.</p>
+        <div class="src"><span class="chip">CONFIRMED</span> The Hindu &middot; India Today &middot; PRS</div>
+      </div>
     </article>
 
-    <article class="card" style="--c:#1d5c86">
-      <div class="icon">
-        <svg viewBox="0 0 64 64" aria-hidden="true">
-          <path d="M8 48h48v8H8z" fill="#15120e"/>
-          <path d="M13 48V32h38v16" fill="#f2ecdf" stroke="#15120e" stroke-width="3"/>
-          <path d="M17 32a15 15 0 0 1 30 0" fill="#1d5c86"/>
-          <path d="M32 17v15M26 17v15M38 17v15" stroke="#f2ecdf" stroke-width="3"/>
-          <path d="M8 28h48" stroke="#15120e" stroke-width="4"/>
-          <circle cx="32" cy="9" r="3.5" fill="#b83227"/>
-          <path d="M32 12v4" stroke="#15120e" stroke-width="3"/>
+    <article class="card" style="--c:#1f4e79;--sky:#d9e2e9">
+      <div class="scene">
+        <svg viewBox="0 0 242 66" preserveAspectRatio="none">
+          <rect width="242" height="66" fill="#d9e2e9"/>
+          <path d="M0 54h242v12H0z" fill="#a99f8d"/>
+          <path d="M32 54V22h74v32z" fill="#e9e4d6"/>
+          <path d="M24 22l45-12 45 12z" fill="#cfc7b5"/>
+          <path d="M34 54V26M49 54V26M64 54V26M79 54V26M94 54V26" stroke="#5a554c" stroke-width="3"/>
+          <path d="M24 24h90" stroke="#5a554c" stroke-width="2"/>
+          <path d="M132 48l72-14 3 7-72 14z" fill="#25231f"/>
+          <path d="M150 44l8-2 4 10-3 1z" fill="#25231f"/>
+          <path d="M130 51l-5 6 3 2 5-6z" fill="#25231f"/>
+          <path d="M196 33l12-3" stroke="#25231f" stroke-width="5"/>
+          <path d="M120 20l22 22M120 20l-4 8" stroke="#c03127" stroke-width="2"/>
+          <text x="170" y="18" font-size="9" font-weight="bold" fill="#1f4e79">SPLIT</text>
         </svg>
+        <span class="tag">NORTH AMERICA &middot; USA</span><span class="pin">3</span>
       </div>
-      <div class="txt"><h2>India clears delimitation bill</h2><p>Major electoral reform</p></div>
+      <div class="body">
+        <h3>Supreme Court split on AR-15 bans</h3>
+        <p>Majority of justices sound skeptical of laws banning the rifles. No ruling yet; a decision is expected by June.</p>
+        <div class="src"><span class="chip rep">REPORTED</span> AP &middot; NYT &middot; Reuters</div>
+      </div>
     </article>
 
-    <article class="card" style="--c:#177e6b">
-      <div class="icon">
-        <svg viewBox="0 0 64 64" aria-hidden="true">
-          <path d="M4 47c6 0 6 4 12 4s6-4 12-4 6 4 12 4 6-4 12-4 6 4 12 4" fill="none" stroke="#177e6b" stroke-width="5" stroke-linecap="round"/>
-          <path d="M4 57c6 0 6 4 12 4s6-4 12-4 6 4 12 4 6-4 12-4 6 4 12 4" fill="none" stroke="#177e6b" stroke-width="5" stroke-linecap="round"/>
-          <path d="M8 36l6 10h34l6-10-8 4H16z" fill="#15120e"/>
-          <rect x="23" y="27" width="12" height="9" fill="#f2ecdf" stroke="#15120e" stroke-width="3"/>
-          <rect x="36" y="18" width="8" height="18" fill="#15120e"/>
-          <circle cx="40" cy="12" r="4" fill="#15120e"/>
-          <path d="M50 12l6-6M56 6l-3 1 2 2z" stroke="#b83227" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#b83227"/>
-          <circle cx="52" cy="22" r="3" fill="#b83227"/>
-          <path d="M12 20c3-5 8-7 13-6" fill="none" stroke="#8b8378" stroke-width="3" stroke-linecap="round"/>
+    <article class="card" style="--c:#2e6b4f;--sky:#173a4a">
+      <div class="scene">
+        <svg viewBox="0 0 242 66" preserveAspectRatio="none">
+          <rect width="242" height="66" fill="#173a4a"/>
+          <circle cx="56" cy="36" r="24" fill="#2f6f5a"/>
+          <path d="M32 36a24 24 0 0 0 48 0 24 24 0 0 1-48 0z" fill="#214f40"/>
+          <path d="M44 22c8 6 8 22 0 30M56 14v44" stroke="#7fb39c" stroke-width="1" opacity=".5"/>
+          <rect x="136" y="10" width="12" height="44" rx="6" fill="#efe6d4"/>
+          <rect x="139" y="18" width="6" height="30" rx="3" fill="#c03127"/>
+          <circle cx="142" cy="50" r="8" fill="#efe6d4"/>
+          <text x="156" y="36" font-size="16" font-weight="bold" fill="#f3c94f">2.05&deg;C</text>
+          <text x="156" y="48" font-size="7" fill="#d8e8e0">ABOVE PRE-INDUSTRIAL</text>
+          <path d="M108 58h40" stroke="#f3c94f" stroke-width="1" opacity=".6"/>
         </svg>
+        <span class="tag">CLIMATE &middot; GLOBAL</span><span class="pin">4</span>
       </div>
-      <div class="txt"><h2>Migrant boat lost off Mauritania</h2><p>~300 aboard, many feared dead</p></div>
+      <div class="body">
+        <h3>November is first month above 2&deg;C</h3>
+        <p>Copernicus puts it at <b>2.05&deg;C</b> over pre-industrial levels. Heat levels not expected until the 2030s.</p>
+        <div class="src"><span class="chip off">OFFICIAL DATA</span> Copernicus &middot; AP &middot; DW</div>
+      </div>
     </article>
 
-    <article class="card" style="--c:#5b3a8e">
-      <div class="icon">
-        <svg viewBox="0 0 64 64" aria-hidden="true">
-          <path d="M32 6v50" stroke="#15120e" stroke-width="4" stroke-linecap="round"/>
-          <path d="M10 16h44" stroke="#15120e" stroke-width="4" stroke-linecap="round"/>
-          <path d="M10 16l-5 13h10zM54 16l-5 13h10z" fill="#5b3a8e"/>
-          <path d="M5 29a5 5 0 0 0 10 0M49 29a5 5 0 0 0 10 0" fill="none" stroke="#5b3a8e" stroke-width="3"/>
-          <path d="M22 40h20v6H22z" fill="#15120e"/>
-          <path d="M26 46v5M38 46v5" stroke="#15120e" stroke-width="3"/>
-          <path d="M28 52h8" stroke="#15120e" stroke-width="4"/>
+    <article class="card" style="--c:#a33b23;--sky:#e6ded4">
+      <div class="scene">
+        <svg viewBox="0 0 242 66" preserveAspectRatio="none">
+          <rect width="242" height="66" fill="#e6ded4"/>
+          <path d="M0 52h242v14H0z" fill="#b9ae9d"/>
+          <path d="M40 52V28h150v24z" fill="#3f5d54"/>
+          <path d="M40 28h150l-10-6H50z" fill="#324a43"/>
+          <rect x="52" y="34" width="18" height="9" fill="#d7e3de"/><rect x="76" y="34" width="18" height="9" fill="#d7e3de"/>
+          <rect x="100" y="34" width="18" height="9" fill="#d7e3de"/><rect x="124" y="34" width="18" height="9" fill="#d7e3de"/>
+          <rect x="148" y="34" width="18" height="9" fill="#d7e3de"/>
+          <path d="M0 52h242" stroke="#6e6253" stroke-width="2"/>
+          <path d="M168 30V14h10v16" fill="#b33a2a"/>
+          <circle cx="176" cy="18" r="3" fill="#f3c94f"/>
+          <path d="M160 30l14-12" stroke="#c03127" stroke-width="2" opacity=".7"/>
+          <path d="M186 10l-30 16" stroke="#f3c94f" stroke-width="1" opacity=".45"/>
         </svg>
+        <span class="tag">EAST ASIA &middot; CHINA / DPRK</span><span class="pin">5</span>
       </div>
-      <div class="txt"><h2>Supreme Court weighs AR-15 ban</h2><p>Justices divided</p></div>
+      <div class="body">
+        <h3>Kim wraps up first China state visit</h3>
+        <p>Tours Tianjin&rsquo;s port and new districts. His first state visit abroad in 15 years in power signals a focus on economic development.</p>
+        <div class="src"><span class="chip">CONFIRMED</span> AP &middot; NK News &middot; DW</div>
+      </div>
     </article>
 
-    <article class="card" style="--c:#8f2b22">
-      <div class="icon">
-        <svg viewBox="0 0 64 64" aria-hidden="true">
-          <rect x="14" y="28" width="36" height="28" rx="4" fill="#8f2b22"/>
-          <path d="M22 28v-6a10 10 0 0 1 20 0v6" fill="none" stroke="#15120e" stroke-width="5"/>
-          <circle cx="32" cy="41" r="4" fill="#f2ecdf"/>
-          <path d="M32 45v6" stroke="#f2ecdf" stroke-width="4" stroke-linecap="round"/>
-          <path d="M46 10h8v8M10 18v-8h8M18 54h-8v-8M54 46v8h-8" fill="none" stroke="#15120e" stroke-width="3"/>
-          <circle cx="50" cy="12" r="2.5" fill="#b83227"/><circle cx="12" cy="52" r="2.5" fill="#b83227"/>
+    <article class="card" style="--c:#176b6b;--sky:#bcd8d8">
+      <div class="scene">
+        <svg viewBox="0 0 242 66" preserveAspectRatio="none">
+          <rect width="242" height="66" fill="#bcd8d8"/>
+          <path d="M0 44h242v22H0z" fill="#2f7f86"/>
+          <path d="M0 50c20 6 40-6 60 0s40 6 60 0 40-6 60 0 40 6 60 0" fill="none" stroke="#e8f2ef" stroke-width="1.5" opacity=".7"/>
+          <path d="M40 44l10-14h80l12 14z" fill="#6b4a2f"/>
+          <path d="M54 30h68v14H54z" fill="#9a6a3f"/>
+          <path d="M74 30v-8h18v8" fill="#efe6d4"/>
+          <g fill="#25231f"><circle cx="60" cy="26" r="3"/><circle cx="70" cy="24" r="3"/><circle cx="82" cy="25" r="3"/><circle cx="94" cy="24" r="3"/><circle cx="106" cy="26" r="3"/></g>
+          <path d="M160 18l52 10M160 22l40 6" stroke="#f3c94f" stroke-width="1" opacity=".5"/>
+          <path d="M186 34l8 6" stroke="#c03127" stroke-width="2"/>
         </svg>
+        <span class="tag">AFRICA &middot; MAURITANIA</span><span class="pin">6</span>
       </div>
-      <div class="txt"><h2>AI giants urge stronger encryption</h2><p>OpenAI · Anthropic · Google</p></div>
+      <div class="body">
+        <h3>224 dead as migrant boat capsizes</h3>
+        <p><b>171 rescued</b> from a Senegal-bound boat. Survivors describe days without food or water on the Atlantic route.</p>
+        <div class="src"><span class="chip">CONFIRMED</span> BBC &middot; Washington Post &middot; IOM</div>
+      </div>
     </article>
-  </main>
 
-  <footer><span>Reported 3 December 2026</span><span>AP · BBC · Al Jazeera</span></footer>
+    <article class="card" style="--c:#3b5f8a;--sky:#cfd8db">
+      <div class="scene">
+        <svg viewBox="0 0 242 66" preserveAspectRatio="none">
+          <rect width="242" height="66" fill="#cfd8db"/>
+          <path d="M0 48h242v18H0z" fill="#5f7f8a"/>
+          <path d="M0 48c18 4 36-4 54 0s36 4 54 0 36-4 54 0 36 4 54 0 26 2 26 2v16H0z" fill="#436a75"/>
+          <path d="M36 48V30h30v18M74 48V34h22v14M150 48V26h34v22" fill="#d9d2c2"/>
+          <path d="M36 30l15-8 15 8M150 26l17-8 17 8" fill="#a33b23"/>
+          <path d="M44 34h8v6h-8zM58 34h8v6h-8zM158 32h8v7h-8zM170 32h8v7h-8z" fill="#7b8f96"/>
+          <path d="M28 20l8 14M170 14l-6 12" stroke="#3b5f8a" stroke-width="2" opacity=".6"/>
+          <path d="M0 52h242" stroke="#2b4c56" stroke-width="1"/>
+          <text x="106" y="22" font-size="8" font-weight="bold" fill="#2b4c56">3,915</text>
+        </svg>
+        <span class="tag">SOUTH ASIA &middot; NEPAL</span><span class="pin">7</span>
+      </div>
+      <div class="body">
+        <h3>3,915 flood missing declared dead</h3>
+        <p>Four months after August flash floods on the Himalayan border, families can now obtain death certificates and closure.</p>
+        <div class="src"><span class="chip">CONFIRMED</span> BBC &middot; Guardian &middot; DW</div>
+      </div>
+    </article>
+
+    <article class="card" style="--c:#6b3a6b;--sky:#5a4a63">
+      <div class="scene">
+        <svg viewBox="0 0 242 66" preserveAspectRatio="none">
+          <rect width="242" height="66" fill="#5a4a63"/>
+          <circle cx="204" cy="16" r="9" fill="#e8d9b8" opacity=".65"/>
+          <path d="M0 54h242v12H0z" fill="#3c3345"/>
+          <path d="M52 54V16h34v38z" fill="#26232c"/>
+          <path d="M58 22h22v5H58zM58 31h22v5H58zM58 40h22v5H58z" fill="#e8c66a" opacity=".85"/>
+          <path d="M96 54V10h44v44z" fill="#2d2933"/>
+          <path d="M102 18h32v6h-32zM102 29h32v6h-32zM102 40h32v6h-32z" fill="#e8c66a" opacity=".9"/>
+          <path d="M118 0l-8 18 8 6 8-6z" fill="#f3c94f" opacity=".8"/>
+          <path d="M160 24l38 20" stroke="#c03127" stroke-width="3"/>
+          <path d="M166 24l-8 6M186 38l8 4" stroke="#f3c94f" stroke-width="2"/>
+          <path d="M120 10l30 18" stroke="#f3c94f" stroke-width="1" opacity=".4"/>
+        </svg>
+        <span class="tag">MIDDLE EAST &middot; SAUDI / YEMEN</span><span class="pin">8</span>
+      </div>
+      <div class="body">
+        <h3>Houthi missile debris hits Riyadh tower</h3>
+        <p><b>Four hurt</b> in Olaya district. It is the first Houthi strike to reach the heart of the Saudi capital in the war.</p>
+        <div class="src"><span class="chip">CONFIRMED</span> Guardian &middot; Al Jazeera &middot; France 24</div>
+      </div>
+    </article>
+
+    <article class="card" style="--c:#2f5b6b;--sky:#c9d6da">
+      <div class="scene">
+        <svg viewBox="0 0 242 66" preserveAspectRatio="none">
+          <rect width="242" height="66" fill="#c9d6da"/>
+          <path d="M0 40h242v26H0z" fill="#3f7f8a"/>
+          <path d="M0 44c26 5 52-5 78 0s52 5 78 0 52-5 78 0 26 2 26 2v18H0z" fill="#2f6873"/>
+          <path d="M40 42h128v6H40z" fill="#4a4a4a"/>
+          <path d="M62 28h34v14H62z" fill="#d9d2c2"/>
+          <path d="M70 32h8v5h-8zM84 32h8v5h-8z" fill="#6b7f85"/>
+          <path d="M128 34l-12-8M136 34l-12-7" stroke="#25231f" stroke-width="2"/>
+          <path d="M56 26v-6M50 22h12M50 22l-3 4M62 22l3 4" stroke="#8f2b22" stroke-width="1.5"/>
+          <path d="M170 30l10 8-10 8" stroke="#c03127" stroke-width="3"/>
+          <path d="M196 20l-8 14M196 44l-8-10" stroke="#f3c94f" stroke-width="2"/>
+        </svg>
+        <span class="tag">MIDDLE EAST &middot; SYRIA / SAUDI</span><span class="pin">9</span>
+      </div>
+      <div class="body">
+        <h3>Syrian officers killed in Saudi exercise</h3>
+        <p>Damascus calls it an &ldquo;accidental error&rdquo; at a joint naval exercise. Several officers died; no toll has been released.</p>
+        <div class="src"><span class="chip">CONFIRMED</span> Reuters &middot; Arab News &middot; The National</div>
+      </div>
+    </article>
+
+    <article class="card" style="--c:#4b347a;--sky:#1c2230">
+      <div class="scene">
+        <svg viewBox="0 0 242 66" preserveAspectRatio="none">
+          <rect width="242" height="66" fill="#1c2230"/>
+          <g stroke="#5b7cc9" stroke-width=".7" opacity=".45">
+            <path d="M20 0v66M44 0v66M68 0v66M92 0v66M116 0v66M140 0v66M164 0v66M188 0v66M212 0v66"/>
+            <path d="M0 12h242M0 28h242M0 44h242M0 60h242"/>
+          </g>
+          <rect x="92" y="18" width="58" height="38" rx="5" fill="#efe6d4"/>
+          <path d="M106 18v-8h30v8" fill="none" stroke="#efe6d4" stroke-width="5"/>
+          <circle cx="121" cy="38" r="7" fill="#1c2230"/>
+          <path d="M121 31v14M114 38h14" stroke="#7fd0b8" stroke-width="2"/>
+          <path d="M121 38l-22 18" stroke="#c03127" stroke-width="2.5"/>
+          <path d="M99 56l-6 3M99 56l3 6" stroke="#f3c94f" stroke-width="2"/>
+          <text x="158" y="46" font-size="8" fill="#9fd8c8">RSA</text>
+          <text x="158" y="56" font-size="6" fill="#7f9fb8">THEORETICAL</text>
+        </svg>
+        <span class="tag">TECH &middot; GLOBAL</span><span class="pin">10</span>
+      </div>
+      <div class="body">
+        <h3>AI labs urge leap to quantum-safe encryption</h3>
+        <p>An Anthropic paper warns RSA may fall. OpenAI, Apple, Microsoft and Amazon back a stronger standard; the NSA speeds guidance.</p>
+        <div class="src"><span class="chip rep">REPORTED</span> Fortune &middot; Guardian &middot; AP</div>
+      </div>
+    </article>
+
+    <article class="card" style="--c:#a33b23;--sky:#e3d3bd">
+      <div class="scene">
+        <svg viewBox="0 0 242 66" preserveAspectRatio="none">
+          <rect width="242" height="66" fill="#e3d3bd"/>
+          <path d="M0 52h242v14H0z" fill="#b7a78e"/>
+          <path d="M40 52V34h74v18z" fill="#4a4f45"/>
+          <path d="M56 30h26v14H56z" fill="#6b705f"/>
+          <path d="M88 30h14v14H88z" fill="#6b705f"/>
+          <circle cx="52" cy="52" r="6" fill="#25231f"/><circle cx="72" cy="52" r="6" fill="#25231f"/><circle cx="92" cy="52" r="6" fill="#25231f"/>
+          <path d="M120 42l36 4" stroke="#25231f" stroke-width="2"/>
+          <rect x="162" y="20" width="34" height="22" fill="#1f4e79"/>
+          <rect x="162" y="20" width="34" height="10" fill="#c03127"/>
+          <path d="M170 33l6 3 6-3" stroke="#efe6d4" stroke-width="2"/>
+          <path d="M196 24l6 4M196 30l6 4" stroke="#25231f" stroke-width="1" opacity=".5"/>
+          <path d="M140 18c8-8 18-8 24 0" fill="none" stroke="#6b5b48" stroke-width="2" opacity=".5"/>
+        </svg>
+        <span class="tag">CARIBBEAN &middot; HAITI</span><span class="pin">11</span>
+      </div>
+      <div class="body">
+        <h3>Salvadoran troops join Haiti gang push</h3>
+        <p>Deployed in Carrefour-Feuilles to retake gang-held districts of Port-au-Prince. Residents return warily.</p>
+        <div class="src"><span class="chip rep">REPORTED</span> France 24 &middot; AP</div>
+      </div>
+    </article>
+
+    <article class="card" style="--c:#3b3b6b;--sky:#0e1520">
+      <div class="scene">
+        <svg viewBox="0 0 242 66" preserveAspectRatio="none">
+          <rect width="242" height="66" fill="#0e1520"/>
+          <circle cx="64" cy="54" r="42" fill="#2f6f8a"/>
+          <path d="M22 54a42 42 0 0 0 84 0 42 42 0 0 1-84 0z" fill="#1f5367"/>
+          <path d="M34 42c10 4 14 12 10 22M50 28c8 8 10 18 8 30" stroke="#7fb3c8" stroke-width="1" opacity=".6"/>
+          <path d="M118 24l54-10 6 18-54 10z" fill="#d9d2c2"/>
+          <path d="M144 22l-8-12M152 24l-2-10" stroke="#c9c2b2" stroke-width="2"/>
+          <path d="M118 34l-24 18M172 32l30 10" stroke="#f3c94f" stroke-width="1" opacity=".5"/>
+          <circle cx="94" cy="52" r="2" fill="#e8c66a"/>
+          <text x="186" y="48" font-size="7" fill="#9fc8d8">20:14 UTC</text>
+        </svg>
+        <span class="tag">SPACE &middot; NASA</span><span class="pin">12</span>
+      </div>
+      <div class="body">
+        <h3>Europa Clipper swings past Earth</h3>
+        <p>Passes about <b>3,200 km</b> above Earth at 20:14 UTC, uses Earth&rsquo;s gravity to bend toward Jupiter&rsquo;s icy moon.</p>
+        <div class="src"><span class="chip sch">SCHEDULED</span> NASA &middot; BBC Sky at Night</div>
+      </div>
+    </article>
+
+  </div>
+
+  <section class="also">
+    <div class="also-head">
+      <h2>Also on Thursday 3 December</h2>
+      <span>21 more stories &middot; every one dated</span>
+    </div>
+    <div class="also-list">
+      <ul>
+        <li><span class="co">SOUTH KOREA</span>Supreme Court finalises <span class="num">5-year</span> term for ex-first lady Kim Keon Hee.</li>
+        <li><span class="co">MALAYSIA</span>Ex-PM Muhyiddin acquitted of sedition after the Pahang Sultan&rsquo;s pardon.</li>
+        <li><span class="co">USA</span>Fort Hood gunman Nidal Hasan asks Supreme Court to halt Saturday&rsquo;s firing squad.</li>
+        <li><span class="co">USA</span>Ohio finds <span class="num">2,567</span> uncounted ballots; flips a state House seat.</li>
+        <li><span class="co">USA</span>Ford recalls <span class="num">704,000</span> SUVs over carbon-monoxide leaks tied to two deaths.</li>
+        <li><span class="co">USA</span>MLB owners lock out players after CBA talks fail; 2027 season in doubt.</li>
+        <li><span class="co">USA</span>Senate passes Epstein files bill unanimously; Trump&rsquo;s signature uncertain.</li>
+      </ul>
+      <ul>
+        <li><span class="co">CANADA</span>Government confirms data theft; <span class="num">125,000</span> files reported taken; Carney warns of AI threat.</li>
+        <li><span class="co">KENYA</span>First commercial oil flows from Turkana: <span class="num">20,000 bpd</span> target, 1,100 km to coast.</li>
+        <li><span class="co">ISRAEL</span>Six MPs defect; Eisenkot&rsquo;s bid to unseat Netanyahu gains despite turmoil.</li>
+        <li><span class="co">EL SALVADOR</span>Mass trial of <span class="num">563</span> alleged Barrio 18 members opens over ~15,000 crimes.</li>
+        <li><span class="co">PARAGUAY</span>Ex-first lady Leticia Ocampos charged in Ueno Bank collapse; house arrest.</li>
+        <li><span class="co">ARGENTINA</span>Fire at PECOM petrochemical plant in Chubut; workers evacuated safely.</li>
+        <li><span class="co">AUSTRALIA</span><span class="num">M5.3</span> quake off Mackay; ASIO warns of copycat attacks before Bondi anniversary.</li>
+      </ul>
+      <ul>
+        <li><span class="co">GERMANY</span>Cabinet approves a fuel price cap from January 2027 amid the Iran-war energy shock.</li>
+        <li><span class="co">VATICAN</span>Pope Leo XIV calls settler attacks on West Bank churches racist.</li>
+        <li><span class="co">ITALY</span>Cleaning reveals Michelangelo self-portrait in the Sistine Chapel&rsquo;s Last Judgement.</li>
+        <li><span class="co">UK</span>Oxford names &ldquo;Slopaganda&rdquo; its 2026 word of the year.</li>
+        <li><span class="co">SPACE</span>Gaia releases a 3D map of <span class="num">2.8 billion</span> objects, plus new black holes.</li>
+        <li><span class="co">USA</span>J.P. Morgan&rsquo;s silver tureen sells for nearly <span class="num">$16M</span>, a Christie&rsquo;s record.</li>
+        <li><span class="co">USA</span>Diane Rehm, 90, plans a medically assisted death after a rare cancer diagnosis.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="numbers">
+    <div class="n"><b>4</b><span>killed at Kyiv mall</span></div>
+    <div class="n"><b>177&ndash;65</b><span>India upper-house vote</span></div>
+    <div class="n"><b>2.05&deg;C</b><span>November above pre-industrial</span></div>
+    <div class="n"><b>224</b><span>dead off Mauritania</span></div>
+    <div class="n"><b>3,915</b><span>Nepal flood dead declared</span></div>
+    <div class="n"><b>$56K</b><span>Bitcoin after AI crypto warning</span></div>
+  </div>
+
+  <footer>
+    <span><b>ONE DAY, ONE PAGE</b> &nbsp; Reported 3 Dec 2026 (UTC). Drawn scenes, not photos.</span>
+    <span>Sources: AP &middot; Reuters &middot; BBC &middot; Guardian &middot; Al Jazeera &middot; DW &middot; NASA &middot; Copernicus &middot; IOM</span>
+  </footer>
 </div>
 </body>
 </html>
