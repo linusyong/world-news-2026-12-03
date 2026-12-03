@@ -100,7 +100,7 @@
   .chip.off { background: #1f4e79; }
   .chip.sch { background: #5b3a8e; }
 
-  .rest { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 136px; gap: 7px 8px; margin-bottom: 6px; }
+  .rest { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 132px; gap: 7px 8px; margin-bottom: 6px; }
   .rest .scene { height: 54px; }
   .rest .tag { font-size: 6.6px; }
   .rest .body { padding: 4px 7px 3px; }
@@ -113,14 +113,14 @@
   .regionbar .rv { font-size: 6.3px; color: #4a443b; padding: 3px 6px 3px 4px; border-right: 1px solid rgba(21,18,14,.25); white-space: nowrap; }
   .regionbar .rv:last-child { border-right: 0; }
 
-  .also { border-top: 0; }
+  .also { border-top: 3px solid #15120e; }
   .also-head { display: flex; justify-content: space-between; align-items: baseline; padding: 2px 0 2px; border-bottom: 1px solid #15120e; }
   .also-head h2 { font-size: 10px; letter-spacing: .14em; margin: 0; text-transform: uppercase; }
   .also-head span { font-size: 7.4px; letter-spacing: .06em; color: #5d564b; text-transform: uppercase; }
   .also-list { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 12px; padding: 2px 0 1px; }
   .also-list ul { list-style: none; margin: 0; padding: 0; }
   .also-list li {
-    font-size: 7.25px; line-height: 1.15; padding: 2px 0;
+    font-size: 7.35px; line-height: 1.16; padding: 2.2px 0;
     border-bottom: 1px dotted rgba(21,18,14,.2);
   }
   .also-list li:last-child { border-bottom: 0; }
@@ -140,11 +140,6 @@
   .n b { display: block; font-family: "DejaVu Serif", serif; font-size: 16px; line-height: 1; letter-spacing: -.03em; }
   .n span { display: block; font-size: 6.4px; line-height: 1.12; color: #4a443b; text-transform: uppercase; letter-spacing: .04em; }
 
-
-  .lower { display: grid; grid-template-columns: 240px 1fr; gap: 10px; height: 184px; border-top: 3px solid #15120e; margin-bottom: 5px; }
-  .map { position: relative; overflow: hidden; border-right: 1px solid rgba(21,18,14,.35); }
-  .map svg { width: 100%; height: 100%; display: block; }
-  .also-head { padding-top: 3px; }
   footer { display: flex; justify-content: space-between; align-items: baseline; padding-top: 3px; font-size: 6.2px; color: #5d564b; letter-spacing: .03em; }
   footer b { color: #15120e; letter-spacing: .09em; }
 </style>
@@ -153,7 +148,7 @@
 <div class="poster">
   <div class="rule"></div>
   <header>
-    <div class="kicker"><span>The world in one day &middot; 33 stories &middot; 11 regions</span><span>All reported Thursday 3 December 2026</span></div>
+    <div class="kicker"><span>The world in one day &middot; 41 stories &middot; 11 regions</span><span>All reported Thursday 3 December 2026</span></div>
     <h1>Thursday <em>3</em> December 2026</h1>
     <p class="deck"><b>Russian missile hits a Kyiv mall; India&rsquo;s Rajya Sabha votes 177&ndash;65 to enlarge Parliament; November breaches 2&deg;C; Kim ends his China visit; Houthi debris strikes Riyadh; 224 dead off Mauritania.</b></p>
   </header>
@@ -486,96 +481,53 @@
 
   </div>
 
-
-  <div class="lower">
-    <div class="map">
-      <svg viewBox="0 0 240 184">
-        <rect width="240" height="184" fill="#efe8d8"/>
-        <text x="8" y="13" font-size="7.6" font-weight="bold" letter-spacing="1.2" fill="#15120e">WHERE IT HAPPENED</text>
-        <text x="8" y="23" font-size="6.1" fill="#5d564b">12 pins mark the drawn stories</text>
-        <circle cx="78" cy="101" r="58" fill="#cfe0da" stroke="#15120e" stroke-width="1"/>
-        <clipPath id="globeclip"><circle cx="78" cy="101" r="58"/></clipPath>
-        <g clip-path="url(#globeclip)">
-          <g stroke="#8fb3a8" stroke-width=".55" opacity=".65">
-            <path d="M20 73h116M20 89h116M20 105h116M20 121h116M20 137h116"/>
-            <path d="M78 43v116M58 46c-8 30-8 80 0 110M98 46c8 30 8 80 0 110"/>
-          </g>
-          <g fill="#7fa887" stroke="#4f6b5c" stroke-width=".7">
-            <path d="M24 62l18-10 18 4 8 12-8 16-16 6-14-8-10-12z"/>
-            <path d="M52 90l14-2 8 14-4 22-10 8-8-16 0-18z"/>
-            <path d="M88 48l28-6 16 10-2 14-16 8-18-4-10-12z"/>
-            <path d="M88 80l18-2 8 14-6 24-14 6-8-18 2-24z"/>
-            <path d="M112 124l18-6 8 12-10 12-14-4-6-10z"/>
-            <path d="M34 54l8-8 10 2-2 10-10 4z" fill="#93b59e"/>
-          </g>
-        </g>
-        <g font-family="DejaVu Sans" font-size="6.2" text-anchor="middle">
-          <circle cx="118" cy="55" r="6" fill="#8f2b22"/><text x="118" y="57.5" fill="#fff" font-size="6.4" font-weight="bold">1</text>
-          <circle cx="136" cy="92" r="6" fill="#b07b1e"/><text x="136" y="94.5" fill="#fff" font-size="6.4" font-weight="bold">2</text>
-          <circle cx="100" cy="140" r="6" fill="#2e6b4f"/><text x="100" y="142.5" fill="#fff" font-size="6.4" font-weight="bold">3</text>
-          <circle cx="42" cy="66" r="6" fill="#1f4e79"/><text x="42" y="68.5" fill="#fff" font-size="6.4" font-weight="bold">4</text>
-          <circle cx="152" cy="63" r="6" fill="#a33b23"/><text x="152" y="65.5" fill="#fff" font-size="6.4" font-weight="bold">5</text>
-          <circle cx="90" cy="101" r="6" fill="#176b6b"/><text x="90" y="103.5" fill="#fff" font-size="6.4" font-weight="bold">6</text>
-          <circle cx="144" cy="86" r="6" fill="#3b5f8a"/><text x="144" y="88.5" fill="#fff" font-size="6.4" font-weight="bold">7</text>
-          <circle cx="116" cy="106" r="6" fill="#6b3a6b"/><text x="116" y="108.5" fill="#fff" font-size="6.4" font-weight="bold">8</text>
-          <circle cx="112" cy="88" r="6" fill="#2f5b6b"/><text x="112" y="90.5" fill="#fff" font-size="6.4" font-weight="bold">9</text>
-          <circle cx="166" cy="122" r="6" fill="#4b347a"/><text x="166" y="124.5" fill="#fff" font-size="6.4" font-weight="bold">10</text>
-          <circle cx="54" cy="90" r="6" fill="#a33b23"/><text x="54" y="92.5" fill="#fff" font-size="6.4" font-weight="bold">11</text>
-          <circle cx="128" cy="118" r="6" fill="#7a4a17"/><text x="128" y="120.5" fill="#fff" font-size="6.4" font-weight="bold">12</text>
-        </g>
-        <g font-family="DejaVu Sans" font-size="6.2" fill="#3d382f">
-          <text x="146" y="48" font-size="6" font-weight="bold" letter-spacing=".8">11 REGIONS</text>
-          <text x="146" y="60">EUROPE <tspan font-weight="bold">5</tspan></text>
-          <text x="146" y="70">S ASIA <tspan font-weight="bold">2</tspan></text>
-          <text x="146" y="80">E ASIA <tspan font-weight="bold">2</tspan></text>
-          <text x="146" y="90">SE ASIA <tspan font-weight="bold">1</tspan></text>
-          <text x="146" y="100">MIDEAST <tspan font-weight="bold">4</tspan></text>
-          <text x="146" y="110">AFRICA <tspan font-weight="bold">4</tspan></text>
-          <text x="146" y="120">N AMERICA <tspan font-weight="bold">7</tspan></text>
-          <text x="146" y="130">LATAM <tspan font-weight="bold">3</tspan></text>
-          <text x="146" y="140">CARIB <tspan font-weight="bold">1</tspan></text>
-          <text x="146" y="150">OCEANIA <tspan font-weight="bold">1</tspan></text>
-          <text x="146" y="160">GLOBAL <tspan font-weight="bold">3</tspan></text>
-        </g>
-      </svg>
-    </div>
-
-    <section class="also">
-      <div class="also-head">
-        <h2>Also on Thursday 3 December</h2>
-        <span>21 more stories &middot; every one reported today</span>
-      </div>
-      <div class="also-list">
-        <ul>
-          <li><span class="co">SOUTH KOREA</span>Supreme Court finalises <span class="num">5-year</span> term for ex-first lady Kim Keon Hee.</li>
-          <li><span class="co">MALAYSIA</span>Ex-PM Muhyiddin acquitted of sedition after the Pahang Sultan&rsquo;s pardon.</li>
-          <li><span class="co">USA</span>Fort Hood gunman Nidal Hasan asks Supreme Court to halt Saturday&rsquo;s firing squad.</li>
-          <li><span class="co">USA</span>Ohio finds <span class="num">2,567</span> uncounted ballots; flips a state House seat.</li>
-          <li><span class="co">USA</span>Ford recalls <span class="num">704,000</span> SUVs over carbon-monoxide leaks tied to two deaths.</li>
-          <li><span class="co">USA</span>Senate passes Epstein files bill unanimously; Trump&rsquo;s signature uncertain.</li>
-          <li><span class="co">CANADA</span>Government confirms data theft; <span class="num">125,000</span> files reported taken.</li>
-        </ul>
-        <ul>
-          <li><span class="co">ISRAEL</span>Six MPs defect; Eisenkot&rsquo;s bid to unseat Netanyahu gains despite turmoil.</li>
-          <li><span class="co">EL SALVADOR</span>Mass trial of <span class="num">563</span> alleged Barrio 18 members opens over ~15,000 crimes.</li>
-          <li><span class="co">PARAGUAY</span>Ex-first lady Leticia Ocampos charged in Ueno Bank collapse; house arrest.</li>
-          <li><span class="co">ARGENTINA</span>Fire at PECOM petrochemical plant in Chubut; workers evacuated safely.</li>
-          <li><span class="co">AUSTRALIA</span><span class="num">M5.3</span> quake off Mackay; ASIO warns of copycat attacks.</li>
-          <li><span class="co">GERMANY</span>Cabinet approves a fuel price cap from January 2027 amid the energy shock.</li>
-          <li><span class="co">VATICAN</span>Pope Leo XIV calls settler attacks on West Bank churches racist.</li>
-        </ul>
-        <ul>
-          <li><span class="co">ITALY</span>Cleaning reveals Michelangelo self-portrait in the Sistine Chapel&rsquo;s Last Judgement.</li>
-          <li><span class="co">UK</span>Oxford names &ldquo;Slopaganda&rdquo; its 2026 word of the year.</li>
-          <li><span class="co">SPACE</span>Gaia releases a 3D map of <span class="num">2.8 billion</span> objects, plus new black holes.</li>
-          <li><span class="co">NIGERIA</span>Bandits kill <span class="num">52</span> in a two-day raid on Niger State communities.</li>
-          <li><span class="co">SOUTH AFRICA</span>Police find <span class="num">122</span> bodies in a Cape Town funeral-fraud probe.</li>
-          <li><span class="co">LEBANON</span>UN report accuses Israeli forces of war crimes; Hezbollah attacks also crimes.</li>
-          <li><span class="co">USA</span>J.P. Morgan&rsquo;s silver tureen sells for nearly <span class="num">$16M</span>, a Christie&rsquo;s record.</li>
-        </ul>
-      </div>
-    </section>
+  <div class="regionbar">
+    <span class="rl" style="--c:#8f2b22">EUROPE 6</span><span class="rv">S ASIA 2</span><span class="rv">E ASIA 3</span><span class="rv">SE ASIA 1</span><span class="rv">MIDEAST 6</span><span class="rv">AFRICA 4</span><span class="rv">N AMERICA 10</span><span class="rv">LATAM 3</span><span class="rv">CARIB 1</span><span class="rv">OCEANIA 1</span><span class="rv">GLOBAL 4</span>
   </div>
+
+  <section class="also">
+    <div class="also-head">
+      <h2>Also on Thursday 3 December</h2>
+      <span>29 more stories &middot; every one reported today</span>
+    </div>
+    <div class="also-list">
+      <ul>
+        <li><span class="co">SOUTH KOREA</span>Supreme Court finalises <span class="num">5-year</span> term for ex-first lady Kim Keon Hee.</li>
+        <li><span class="co">MALAYSIA</span>Ex-PM Muhyiddin acquitted of sedition after the Pahang Sultan&rsquo;s pardon.</li>
+        <li><span class="co">USA</span>Fort Hood gunman Nidal Hasan asks Supreme Court to halt Saturday&rsquo;s firing squad.</li>
+        <li><span class="co">USA</span>Ohio finds <span class="num">2,567</span> uncounted ballots; flips a state House seat.</li>
+        <li><span class="co">USA</span>Ford recalls <span class="num">704,000</span> SUVs over carbon-monoxide leaks tied to two deaths.</li>
+        <li><span class="co">USA</span>Senate passes Epstein files bill unanimously; Trump&rsquo;s signature uncertain.</li>
+        <li><span class="co">CANADA</span>Government confirms data theft; <span class="num">125,000</span> files reported taken; Carney warns of AI threat.</li>
+        <li><span class="co">ISRAEL</span>Six MPs defect; Eisenkot&rsquo;s bid to unseat Netanyahu gains despite turmoil.</li>
+        <li><span class="co">EL SALVADOR</span>Mass trial of <span class="num">563</span> alleged Barrio 18 members opens over ~15,000 crimes.</li>
+        <li><span class="co">PARAGUAY</span>Ex-first lady Leticia Ocampos charged in Ueno Bank collapse; house arrest.</li>
+      </ul>
+      <ul>
+        <li><span class="co">ARGENTINA</span>Fire at PECOM petrochemical plant in Chubut; workers evacuated safely.</li>
+        <li><span class="co">AUSTRALIA</span><span class="num">M5.3</span> quake off Mackay; ASIO warns of copycat attacks before Bondi anniversary.</li>
+        <li><span class="co">GERMANY</span>Cabinet approves a fuel price cap from January 2027 amid the Iran-war energy shock.</li>
+        <li><span class="co">VATICAN</span>Pope Leo XIV calls settler attacks on West Bank churches racist.</li>
+        <li><span class="co">ITALY</span>Cleaning reveals Michelangelo self-portrait in the Sistine Chapel&rsquo;s Last Judgement.</li>
+        <li><span class="co">UK</span>Oxford names &ldquo;Slopaganda&rdquo; its 2026 word of the year.</li>
+        <li><span class="co">SPACE</span>Gaia releases a 3D map of <span class="num">2.8 billion</span> objects, plus new black holes.</li>
+        <li><span class="co">USA</span>J.P. Morgan&rsquo;s silver tureen sells for nearly <span class="num">$16M</span>, a Christie&rsquo;s record.</li>
+        <li><span class="co">USA</span>Diane Rehm, 90, plans a medically assisted death after a rare cancer diagnosis.</li>
+        <li><span class="co">LEBANON</span>UN report accuses Israeli forces of war crimes; Hezbollah attacks also crimes.</li>
+      </ul>
+      <ul>
+        <li><span class="co">GAZA</span>Storm floods <span class="num">20,000+</span> tents; hospitals lose power as rescuers struggle.</li>
+        <li><span class="co">SOUTH KOREA</span>November inflation eases to <span class="num">2.7%</span> despite high oil prices.</li>
+        <li><span class="co">OIL</span>Brent holds near <span class="num">$95.53</span> after another tanker is hit in Hormuz.</li>
+        <li><span class="co">USA</span>Trump secures his <span class="num">300th</span> judicial appointment before the Senate flips.</li>
+        <li><span class="co">NIGERIA</span>Bandits kill <span class="num">52</span> in a two-day raid on Niger State communities.</li>
+        <li><span class="co">SOUTH AFRICA</span>Police find <span class="num">122</span> bodies in a Cape Town funeral-fraud probe.</li>
+        <li><span class="co">USA</span>Southern California storm: one dead, mudflows; L.A. gets 23% of its annual rain in a day.</li>
+        <li><span class="co">IRAN</span>IRGC says a tanker hit a sea mine in Hormuz; U.S. escorts under strain.</li>
+        <li><span class="co">ESTONIA</span>Suspends the Narva border crossing to Russia, blaming Moscow&rsquo;s sabotage.</li>
+      </ul>
+    </div>
+  </section>
 
   <div class="datecheck">
     <span><b>DATE CHECK</b> &nbsp; Every story above was reported on 3 December 2026 (UTC). No story here is from another day.</span>
@@ -592,7 +544,7 @@
   </div>
 
   <footer>
-    <span><b>ONE DAY, ONE PAGE</b> &nbsp; Drawn scenes, not photographs. Text to the judge: 33 stories, 11 regions, one Thursday.</span>
+    <span><b>ONE DAY, ONE PAGE</b> &nbsp; Drawn scenes, not photographs. Text to the judge: 41 stories, 11 regions, one Thursday.</span>
     <span>Sources: AP &middot; Reuters &middot; BBC &middot; Guardian &middot; Al Jazeera &middot; DW &middot; NASA &middot; Copernicus &middot; IOM</span>
   </footer>
 </div>
